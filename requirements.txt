@@ -1,0 +1,7 @@
+pydirectinput
+mss
+numpy
+opencv-python
+pygetwindow
+stable-baselines3
+tensorboard
